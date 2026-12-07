@@ -1,37 +1,53 @@
-👨‍💻 Frontend Developer | Master's Student in Web Development
----
+# Lazar Todorovic
 
-### Hi  ! 👋🏻
+### Frontend Developer · Vue / Nuxt / React / TypeScript · Applied AI
 
-### About Me
-My name is Lazar Todorovic and I'm Frontend developer. I'm originally from Serbia, living in Paris ! 🇷🇸 🇫🇷<br>
-Currently pursuing a Master's degree in Web Development, honing my skills in both theoretical and practical aspects of frontend technologies.
-In my free time, I love to play tennis and football, and also hiking is my favorite hobby ! ✌🏼
+📍 Paris · 🌍 Serbian, French, English
 
-- **Working on:** Developing new features and responsive, interactive components using Vue.js. Also engaging in pair programming to solve issues efficiently
-- **Learning:** Currently learning React to enhance my frontend skills
-- **Interests:** Passionate about logic, creativity, and solving problems
-- **Goal:** To collaborate with a team that values knowledge, teamwork, and innovation
+I build web interfaces that are fast, clear and maintainable, and I'm increasingly working across the full stack. My current focus is where frontend meets AI: turning models into features people can understand and trust.
 
-### Skills
-- **Frontend:** Proficient in JS, with practical experience in building scalable web applications
-- **Other Technologies:** Familiar with Agile methodologies, and continuous integration/continuous deployment processes
-- **Soft Skills:** Excellent teamwork and collaboration abilities, adaptive to changing environments, strong problem-solving skills, and effective communication
-  
-### Languages and Tools
-<div>
-   <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" title="Vue" alt="Vue" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-</div>
+## 🛠 Skills
 
-### How to reach me
-<div><a href="https://www.linkedin.com/in/lazar-v-todorovic-3a3312188/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white"/></a>
- <a href="mailto:eleazartodor@gmail.com">
-<img src="https://img.shields.io/badge/Email-blue?logo=Email&logoColor=white"/></a>
-</div>
-<hr/>
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+
+**Tooling**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+## 🤖 AI
+
+- **Document intelligence:** OCR and AI-based data extraction
+- **Human-in-the-loop:** important AI results are validated, and a person makes the final call
+- **AI-assisted development:** using tools like Claude Code, while reviewing what goes into the codebase
+
+## ⚙️ How I work
+
+- **Real functionality:** every button does something
+- **Small, focused files:** clear responsibilities, easier reviews
+- **Visible failures:** errors should be easy to see and understand
+- **Docs move with code**
+- **Team first:** pair programming, Agile, CI/CD
+
+## 🌱 Currently leveling up
+
+Frontend system design · AI engineering · Technical leadership
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lazar_Todorovic-0A66C2?style=flat-square)](https://www.linkedin.com/in/lazarvtodorovic/)
